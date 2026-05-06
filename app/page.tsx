@@ -1,5 +1,4 @@
 import { Navbar } from '@/components/Navbar';
-import { Ticker } from '@/components/Ticker';
 import { Hero } from '@/components/Hero';
 import { Stats } from '@/components/Stats';
 import { Products } from '@/components/Products';
@@ -15,7 +14,6 @@ export default function Page() {
   return (
     <main style={{ paddingTop: 'var(--nav-h)' }}>
       <Navbar />
-      <Ticker />
       <Hero />
       <Stats />
       <Products />

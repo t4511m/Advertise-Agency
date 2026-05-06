@@ -16,7 +16,6 @@
   --w05: rgba(255, 255, 255, 0.05);
 
   --nav-h: 72px;
-  --tick-h: 42px;
 }
 
 * {
@@ -200,7 +199,7 @@ svg {
 .hero {
   position: relative;
   overflow: hidden;
-  height: calc(100vh - var(--nav-h) - var(--tick-h));
+  height: calc(100vh - var(--nav-h));
   min-height: 720px;
   background: var(--ink);
 }
@@ -341,31 +340,6 @@ svg {
 .outline-text {
   color: transparent;
   -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.85);
-}
-
-/* ---------- Ticker ---------- */
-.ticker {
-  position: relative;
-  height: var(--tick-h);
-  background: var(--red);
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.15);
-}
-.ticker-track {
-  display: flex;
-  gap: 40px;
-  white-space: nowrap;
-  animation: Ktick 22s linear infinite;
-  padding-left: 40px;
-}
-.ticker span {
-  font-family: var(--font-mono), monospace;
-  font-size: 10px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--white);
 }
 
 /* ---------- Marquee ---------- */
@@ -1182,6 +1156,6 @@ svg {
   }
   .hero {
     min-height: 600px;
-    height: calc(100vh - var(--nav-h) - var(--tick-h));
+    height: calc(100vh - var(--nav-h));
   }
 }
