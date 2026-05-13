@@ -7,7 +7,8 @@
       "Bash(pnpm view *)",
       "Bash(pnpm dev *)",
       "Bash(curl -s -o /tmp/page.html -w \"HTTP %{http_code} / %{size_download} bytes\\\\n\" http://localhost:3000/)",
-      "Read(//tmp/**)"
+      "Read(//tmp/**)",
+      "Bash(gh repo *)"
     ]
   }
 }
